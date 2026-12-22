@@ -1,0 +1,11 @@
+/bin/
+/work/
+.vs/
+*.user
+*.local
+*.pfx
+*.key
+*.log
+.env*
+Thumbs.db
+Desktop.ini
